@@ -1,0 +1,67 @@
+[
+  {
+    "name": "web-01",
+    "env": "prod",
+    "status": "running",
+    "cpu": 91,
+    "tags": {
+      "owner": "platform",
+      "project": "storefront"
+    }
+  },
+  {
+    "name": "web-02",
+    "env": "prod",
+    "status": "running",
+    "cpu": 78,
+    "tags": {
+      "owner": "platform",
+      "project": "storefront"
+    }
+  },
+  {
+    "name": "web-03",
+    "env": "dev",
+    "status": "running",
+    "cpu": 12,
+    "tags": {
+      "project": "storefront"
+    }
+  },
+  {
+    "name": "db-01",
+    "env": "prod",
+    "status": "running",
+    "cpu": 45,
+    "tags": {
+      "owner": "data",
+      "project": "orders"
+    }
+  },
+  {
+    "name": "db-02",
+    "env": "staging",
+    "status": "stopped",
+    "cpu": 0,
+    "tags": {
+      "owner": "data"
+    }
+  },
+  {
+    "name": "cache-01",
+    "env": "prod",
+    "status": "running",
+    "cpu": 83,
+    "tags": {}
+  },
+  {
+    "name": "batch-01",
+    "env": "dev",
+    "status": "stopped",
+    "cpu": 0,
+    "tags": {
+      "owner": "analytics",
+      "project": "reports"
+    }
+  }
+]
